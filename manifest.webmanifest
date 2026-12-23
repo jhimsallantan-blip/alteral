@@ -1,0 +1,12 @@
+{
+  "name": "Alteral",
+  "short_name": "Alteral",
+  "description": "App cloner with virtual spaces, live displays and adb controls.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1B1B3A",
+  "theme_color": "#1B1B3A",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
